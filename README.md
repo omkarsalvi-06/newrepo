@@ -1,3 +1,3 @@
 # new project
-this project was created from loocal system
-created by Omkar Salvi
+this project was created from loocal system.
+created by Omkar Salvi.
